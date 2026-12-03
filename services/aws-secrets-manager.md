@@ -11,4 +11,4 @@
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_secretsmanager](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_secretsmanager.html)
 - **PQC Documentation:**
   - [Post-quantum TLS in AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/security_data-protection_pqtls.html)
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)

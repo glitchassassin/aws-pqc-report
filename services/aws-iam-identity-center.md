@@ -10,5 +10,5 @@
 - **Primary AWS Documentation:** [AWS IAM Identity Center Documentation](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_sso](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_sso.html)
 - **PQC Documentation:**
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
   - [AWS Post-Quantum Cryptography](https://aws.amazon.com/security/post-quantum-cryptography/)

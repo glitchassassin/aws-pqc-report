@@ -11,4 +11,4 @@
 - **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
 - **PQC Documentation:**
   - [Post-quantum TLS for AWS SDK clients](https://docs.aws.amazon.com/kms/latest/developerguide/two-way-post-quantum-tls.html)
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)

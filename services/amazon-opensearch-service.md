@@ -11,7 +11,7 @@
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_opensearchservice](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_opensearchservice.html)
 - **PQC Documentation:**
   - [Configuring TLS security policies in Amazon OpenSearch Service](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/customendpoint.html)
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Support PQC
 

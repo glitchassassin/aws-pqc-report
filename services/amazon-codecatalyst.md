@@ -7,5 +7,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon CodeCatalyst Documentation](https://docs.aws.amazon.com/codecatalyst/latest/userguide/welcome.html)
-- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_codecatalyst](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_codecatalyst.html)
+- **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
 - **PQC Documentation:** None (service-specific PQC documentation not published)

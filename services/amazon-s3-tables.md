@@ -10,5 +10,5 @@
 - **Primary AWS Documentation:** [Amazon S3 Tables Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_s3tables](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_s3tables.html)
 - **PQC Documentation:**
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
   - [AWS Post-Quantum Cryptography](https://aws.amazon.com/security/post-quantum-cryptography/)

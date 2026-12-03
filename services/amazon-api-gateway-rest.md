@@ -11,7 +11,7 @@
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_apigateway](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_apigateway.html)
 - **PQC Documentation:**
   - [Security policies in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies.html)
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Support PQC
 

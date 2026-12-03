@@ -11,7 +11,7 @@
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_acmpca](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_acmpca.html)
 - **PQC Documentation:**
   - [Post-quantum cryptography in AWS Private CA](https://docs.aws.amazon.com/privateca/latest/userguide/PcaCreateCa.html)
-  - [Post-quantum (ML-DSA) code signing with AWS Private CA & AWS KMS](https://aws.amazon.com/blogs/security/)
+  - [Post-quantum (ML-DSA) code signing with AWS Private CA & AWS KMS](https://aws.amazon.com/blogs/security/post-quantum-ml-dsa-code-signing-with-aws-private-ca-and-aws-kms/)
   - [AWS Post-Quantum Cryptography](https://aws.amazon.com/security/post-quantum-cryptography/)
 
 ## Python CDK v2 — Enforce PQC

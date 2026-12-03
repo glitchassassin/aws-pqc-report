@@ -91,7 +91,6 @@
 | [Amazon Lex](services/amazon-lex.md) | Machine Learning & Generative AI | 5 — Does not support PQC | — |
 | [Amazon Lightsail](services/amazon-lightsail.md) | Compute | 5 — Does not support PQC | — |
 | [Amazon Location Service](services/amazon-location-service.md) | Frontend Web & Mobile | 5 — Does not support PQC | — |
-| [Amazon Lookout for Equipment](services/amazon-lookout-for-equipment.md) | Machine Learning & Generative AI | 5 — Does not support PQC | — |
 | [Amazon Managed Blockchain (AMB)](services/amazon-managed-blockchain.md) | Blockchain | 5 — Does not support PQC | — |
 | [Amazon Managed Grafana](services/amazon-managed-grafana.md) | Management & Governance | 5 — Does not support PQC | — |
 | [Amazon Managed Service for Apache Flink](services/amazon-managed-service-for-apache-flink.md) | Analytics | 5 — Does not support PQC | — |
@@ -159,7 +158,6 @@
 | [AWS Elemental MediaConnect](services/aws-elemental-mediaconnect.md) | Media Services | 5 — Does not support PQC | — |
 | [AWS Elemental MediaLive](services/aws-elemental-medialive.md) | Media Services | 5 — Does not support PQC | — |
 | [AWS Elemental MediaPackage](services/aws-elemental-mediapackage.md) | Media Services | 5 — Does not support PQC | — |
-| [AWS Elemental MediaStore](services/aws-elemental-mediastore.md) | Media Services | 5 — Does not support PQC | — |
 | [AWS Elemental MediaTailor](services/aws-elemental-mediatailor.md) | Media Services | 5 — Does not support PQC | — |
 | [AWS Encryption SDK](services/aws-encryption-sdk.md) | Security, Identity, & Compliance | 5 — Does not support PQC | — |
 | [AWS End User Messaging](services/aws-end-user-messaging.md) | Business Applications & End User Computing | 5 — Does not support PQC | — |
@@ -176,7 +174,6 @@
 | [AWS IoT Core for Amazon Sidewalk](services/aws-iot-core-sidewalk.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
 | [AWS IoT Core for LoRaWAN](services/aws-iot-core-lorawan.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
 | [AWS IoT Device Management](services/aws-iot-device-management.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
-| [AWS IoT Events](services/aws-iot-events.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
 | [AWS IoT ExpressLink](services/aws-iot-expresslink.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
 | [AWS IoT FleetWise](services/aws-iot-fleetwise.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
 | [AWS IoT Greengrass](services/aws-iot-greengrass.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
@@ -188,14 +185,11 @@
 | [AWS Lambda](services/aws-lambda.md) | Compute | 5 — Does not support PQC | — |
 | [AWS Network Firewall](services/aws-network-firewall.md) | Security, Identity, & Compliance | 5 — Does not support PQC | — |
 | [AWS Nitro Enclaves](services/aws-nitro-enclaves.md) | Security, Identity, & Compliance | 5 — Does not support PQC | — |
-| [AWS Panorama](services/aws-panorama.md) | Machine Learning & Generative AI | 5 — Does not support PQC | — |
-| [AWS Private 5G](services/aws-private-5g.md) | Telecom | 5 — Does not support PQC | — |
 | [AWS Private CA Connector for Active Directory](services/aws-pca-connector-ad.md) | Security, Identity, & Compliance | 5 — Does not support PQC | — |
 | [AWS Private CA Connector for SCEP](services/aws-pca-connector-scep.md) | Security, Identity, & Compliance | 5 — Does not support PQC | — |
 | [AWS Signer](services/aws-signer.md) | Security, Identity, & Compliance | 5 — Does not support PQC | — |
 | [AWS Snow Family](services/aws-snow-family.md) | Migration & Transfer | 5 — Does not support PQC | — |
 | [AWS Storage Gateway](services/aws-storage-gateway.md) | Storage | 5 — Does not support PQC | — |
-| [AWS Supply Chain](services/aws-supply-chain.md) | Business Applications & End User Computing | 5 — Does not support PQC | — |
 | [AWS Systems Manager](services/aws-systems-manager.md) | Management & Governance | 5 — Does not support PQC | — |
 | [AWS Systems Manager Parameter Store](services/aws-ssm-parameter-store.md) | Management & Governance | 5 — Does not support PQC | — |
 | [AWS Systems Manager Session Manager](services/aws-ssm-session-manager.md) | Management & Governance | 5 — Does not support PQC | — |
@@ -208,7 +202,6 @@
 | [Elastic Load Balancing — Classic Load Balancer (CLB)](services/aws-clb.md) | Networking & Content Delivery | 5 — Does not support PQC | — |
 | [FreeRTOS](services/freertos.md) | Internet of Things (IoT) | 5 — Does not support PQC | — |
 | [Amazon CodeGuru Profiler](services/amazon-codeguru-profiler.md) | Developer Tools | 6 — PQC is not relevant | — |
-| [Amazon CodeGuru Security](services/amazon-codeguru-security.md) | Developer Tools | 6 — PQC is not relevant | — |
 | [Amazon Data Lifecycle Manager (DLM)](services/amazon-dlm.md) | Storage | 6 — PQC is not relevant | — |
 | [Amazon Detective](services/amazon-detective.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
 | [Amazon DevOps Guru](services/amazon-devops-guru.md) | Management & Governance | 6 — PQC is not relevant | — |
@@ -220,8 +213,6 @@
 | [Amazon GuardDuty](services/amazon-guardduty.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
 | [Amazon Inspector](services/amazon-inspector.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
 | [Amazon Macie](services/amazon-macie.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
-| [Amazon Mechanical Turk](services/amazon-mechanical-turk.md) | Business Applications & End User Computing | 6 — PQC is not relevant | — |
-| [Amazon Monitron](services/amazon-monitron.md) | Machine Learning & Generative AI | 6 — PQC is not relevant | — |
 | [Amazon Q Developer in chat applications (AWS Chatbot)](services/aws-chatbot.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [Amazon Route 53 Application Recovery Controller (ARC)](services/amazon-route-53-arc.md) | Networking & Content Delivery | 6 — PQC is not relevant | — |
 | [Amazon Route 53 Resolver DNS Firewall](services/amazon-route-53-dns-firewall.md) | Networking & Content Delivery | 6 — PQC is not relevant | — |
@@ -233,7 +224,6 @@
 | [AWS Account Management](services/aws-account-management.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS AppConfig](services/aws-appconfig.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS Application Auto Scaling](services/aws-application-auto-scaling.md) | Management & Governance | 6 — PQC is not relevant | — |
-| [AWS Application Cost Profiler](services/aws-application-cost-profiler.md) | Cloud Financial Management | 6 — PQC is not relevant | — |
 | [AWS Application Discovery Service](services/aws-application-discovery-service.md) | Migration & Transfer | 6 — PQC is not relevant | — |
 | [AWS Artifact](services/aws-artifact.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
 | [AWS Audit Manager](services/aws-audit-manager.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
@@ -269,9 +259,7 @@
 | [AWS Global Accelerator](services/aws-global-accelerator.md) | Networking & Content Delivery | 6 — PQC is not relevant | — |
 | [AWS Health](services/aws-health.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS IAM Access Analyzer](services/aws-iam-access-analyzer.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
-| [AWS IoT Analytics](services/aws-iot-analytics.md) | Internet of Things (IoT) | 6 — PQC is not relevant | — |
 | [AWS IoT Device Defender](services/aws-iot-device-defender.md) | Internet of Things (IoT) | 6 — PQC is not relevant | — |
-| [AWS IQ](services/aws-iq.md) | Business Applications & End User Computing | 6 — PQC is not relevant | — |
 | [AWS Launch Wizard](services/aws-launch-wizard.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS License Manager](services/aws-license-manager.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS Local Zones](services/aws-local-zones.md) | Compute | 6 — PQC is not relevant | — |
@@ -302,7 +290,6 @@
 | [AWS Service Catalog](services/aws-service-catalog.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS Service Quotas](services/aws-service-quotas.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS Shield](services/aws-shield.md) | Security, Identity, & Compliance | 6 — PQC is not relevant | — |
-| [AWS SimSpace Weaver](services/aws-simspace-weaver.md) | Compute | 6 — PQC is not relevant | — |
 | [AWS Step Functions](services/aws-step-functions.md) | Application Integration | 6 — PQC is not relevant | — |
 | [AWS Support](services/aws-support.md) | Management & Governance | 6 — PQC is not relevant | — |
 | [AWS Transform](services/aws-transform.md) | Migration & Transfer | 6 — PQC is not relevant | — |

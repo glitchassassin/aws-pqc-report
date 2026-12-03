@@ -11,4 +11,4 @@
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_paymentcryptography](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_paymentcryptography.html)
 - **PQC Documentation:**
   - [Data protection in AWS Payment Cryptography](https://docs.aws.amazon.com/payment-cryptography/latest/userguide/data-protection.html)
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/support-for-post-quantum-confidentiality/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
