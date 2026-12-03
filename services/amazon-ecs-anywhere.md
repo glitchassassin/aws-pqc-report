@@ -1,0 +1,11 @@
+# Amazon ECS Anywhere
+
+- **Score:** 5 — Does not support PQC
+- **Category:** Compute
+- **CNSA 2.0 Alignment:** No — SSM hybrid activation and ECS agent control channels do not yet enforce PQC.
+
+## Documentation
+
+- **Primary AWS Documentation:** [Amazon ECS Anywhere Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-anywhere.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_ecs](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_ecs.html)
+- **PQC Documentation:** None (service-specific PQC documentation not published)

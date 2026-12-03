@@ -1,0 +1,11 @@
+# AWS Cost Explorer
+
+- **Score:** 6 — PQC is not relevant
+- **Category:** Cloud Financial Management
+- **CNSA 2.0 Alignment:** Not applicable — billing analytics and forecasting.
+
+## Documentation
+
+- **Primary AWS Documentation:** [AWS Cost Explorer Documentation](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_ce](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_ce.html)
+- **PQC Documentation:** None (service-specific PQC documentation not published)

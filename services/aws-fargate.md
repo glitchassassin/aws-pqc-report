@@ -1,0 +1,11 @@
+# AWS Fargate
+
+- **Score:** 5 — Does not support PQC
+- **Category:** Compute
+- **CNSA 2.0 Alignment:** No — serverless container platform does not expose native PQC TLS settings; terminate ingress at ALB/NLB with PQ policies.
+
+## Documentation
+
+- **Primary AWS Documentation:** [AWS Fargate Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_ecs](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_ecs.html)
+- **PQC Documentation:** None (service-specific PQC documentation not published)
