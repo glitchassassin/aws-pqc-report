@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — managed HTTPS ingress does not yet expose configurable PQ-TLS policies.
+- **CNSA 2.0 Alignment:** No — unconfirmed for managed HTTPS ingress. Lifecycle: closed to new customers (existing customers can continue creating services).
 
 ## Documentation
 

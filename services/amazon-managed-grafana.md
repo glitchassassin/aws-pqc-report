@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** No — Grafana workspace HTTPS endpoints and SAML/SSO do not expose PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Grafana workspace HTTPS endpoints and SAML/SSO do not expose PQ-TLS configuration.
 
 ## Documentation
 

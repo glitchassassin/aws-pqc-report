@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Blockchain
-- **CNSA 2.0 Alignment:** No — Hyperledger Fabric / Ethereum JSON-RPC TLS and ledger signatures use classical ECDSA/secp256k1.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Hyperledger Fabric / Ethereum JSON-RPC TLS and ledger signatures use classical ECDSA/secp256k1.
 
 ## Documentation
 

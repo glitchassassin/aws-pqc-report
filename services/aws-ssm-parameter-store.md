@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** No — SSM API endpoints do not yet document hybrid PQ-TLS support (at-rest `SecureString` uses KMS AES-256).
+- **CNSA 2.0 Alignment:** No — unconfirmed; SSM API endpoints do not yet document hybrid PQ-TLS support (at-rest `SecureString` uses KMS AES-256).
 
 ## Documentation
 

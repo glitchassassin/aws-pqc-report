@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — SSM hybrid activation and ECS agent control channels do not yet enforce PQC.
+- **CNSA 2.0 Alignment:** No — unconfirmed; SSM hybrid activation and ECS agent control channels do not yet enforce PQC.
 
 ## Documentation
 

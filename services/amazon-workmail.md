@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — SMTP/IMAP/EWS TLS endpoints do not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed for SMTP/IMAP/EWS TLS. Lifecycle: closed to new customers April 30, 2026; end of support March 31, 2027.
 
 ## Documentation
 

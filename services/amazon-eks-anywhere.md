@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — cluster PKI and Kubernetes API TLS do not yet support ML-DSA/ML-KEM.
+- **CNSA 2.0 Alignment:** No — unconfirmed; cluster PKI and Kubernetes API TLS do not yet support ML-DSA/ML-KEM.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** No — Prometheus remote-write/query HTTPS endpoints do not yet document PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Prometheus remote-write/query HTTPS endpoints do not yet document PQ-TLS support.
 
 ## Documentation
 

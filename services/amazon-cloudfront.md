@@ -2,8 +2,8 @@
 
 - **Score:** 3 — Supports PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** ⭐ Yes — Viewer-to-edge TLS 1.3 connections support `SecP384r1MLKEM1024` (alongside `X25519MLKEM768` and `SecP256r1MLKEM768`) across existing policies; `TLSv1.3_2025` restricts connections to TLS 1.3 (classical TLS 1.3 fallback remains permitted).
-- **GovCloud / FIPS:** CloudFront is a global commercial edge service (not available inside AWS GovCloud (US) partition); origin-to-CloudFront PQ support depends on origin TLS configuration.
+- **CNSA 2.0 Alignment:** No — viewer-to-edge TLS 1.3 supports hybrid ML-KEM-768 only (`X25519MLKEM768`, `SecP256r1MLKEM768`) with classical fallback; origin-side PQ-TLS is not yet documented.
+- **GovCloud / FIPS:** Commercial global edge service (unavailable in AWS GovCloud (US)).
 
 ## Documentation
 

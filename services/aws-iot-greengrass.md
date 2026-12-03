@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — edge device X.509 authentication and MQTT/TLS to IoT Core use classical algorithms.
+- **CNSA 2.0 Alignment:** No — unconfirmed; edge device X.509 authentication and MQTT/TLS to IoT Core use classical algorithms.
 
 ## Documentation
 

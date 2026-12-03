@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** Not applicable — hybrid physical rack/server infrastructure hosting EC2/ALB/RDS/S3.
+- **CNSA 2.0 Alignment:** Not applicable to rack placement — evaluate hosted services and the managed Outposts service-link VPN independently (service-link PQ status unconfirmed).
 
 ## Documentation
 

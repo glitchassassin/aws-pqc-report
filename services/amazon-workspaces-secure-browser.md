@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — streaming portal TLS does not yet expose configurable PQ-TLS policies.
+- **CNSA 2.0 Alignment:** No — unconfirmed for portal/streaming TLS. Lifecycle: closed to new customers October 29, 2026.
 
 ## Documentation
 

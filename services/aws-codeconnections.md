@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Developer Tools
-- **CNSA 2.0 Alignment:** No — third-party Git OAuth/TLS connections do not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; third-party Git OAuth/TLS connections do not expose PQC configuration.
 
 ## Documentation
 

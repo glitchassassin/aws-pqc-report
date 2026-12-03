@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — SaaS OAuth/audit ingestion connections do not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; SaaS OAuth/audit ingestion connections do not expose PQC configuration.
 
 ## Documentation
 

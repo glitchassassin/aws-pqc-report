@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** No — does not yet expose configurable PQ-TLS listener/target security policies.
+- **CNSA 2.0 Alignment:** No — unconfirmed for managed HTTPS listeners (TLS passthrough leaves negotiation to the backend target, enabling workload-owned PQ).
 
 ## Documentation
 

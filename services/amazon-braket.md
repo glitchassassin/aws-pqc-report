@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Quantum Technologies
-- **CNSA 2.0 Alignment:** No — Braket job/notebook API endpoints do not yet document hybrid PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Braket job/notebook API endpoints do not yet document hybrid PQ-TLS support.
 
 ## Documentation
 

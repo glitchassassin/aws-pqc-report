@@ -2,8 +2,8 @@
 
 - **Score:** 2 — Can be configured to enforce PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** ⭐ Yes — PostgreSQL 18+ supports `ssl_groups` with `SecP384r1MLKEM1024` over TLS 1.3 (`ssl_min_protocol_version=TLSv1.3`, `rds.force_ssl=1`).
-- **GovCloud / FIPS:** Requires PostgreSQL 18 or later and client drivers linked against OpenSSL 3.5+ (or equivalent ML-KEM TLS 1.3 library); verify PG 18 availability in AWS GovCloud (US).
+- **CNSA 2.0 Alignment:** No — RDS for PostgreSQL 18 allowlists hybrid ML-KEM-768 groups (`X25519MLKEM768`, `SecP256r1MLKEM768`) in `ssl_groups`; `ML-KEM-1024` is not allowlisted.
+- **GovCloud / FIPS:** Requires PostgreSQL 18+ and ML-KEM-capable TLS 1.3 clients; GovCloud/FIPS parity for PostgreSQL 18 `ssl_groups` is undocumented.
 
 ## Documentation
 
@@ -24,16 +24,18 @@ class RdsPostgresPqcStack(Stack):
     def __init__(self, scope: Construct, construct_id: str, vpc: ec2.IVpc, **kwargs) -> None:
         super().__init__(scope, construct_id, **kwargs)
 
-        # Enforce TLS 1.3 + CNSA 2.0 hybrid ML-KEM-1024 (no classical-only fallback groups)
+        # Enforce TLS 1.3 + documented hybrid ML-KEM-768 groups (no classical-only fallback).
+        # RDS for PostgreSQL 18 allowlists: X25519MLKEM768, SecP256r1MLKEM768,
+        # X25519, prime256v1, secp384r1 (ML-KEM-1024 is not in the allowlist).
         param_group = rds.CfnDBParameterGroup(
             self,
             "Postgres18PqcParamGroup",
             family="postgres18",
-            description="Enforce TLS 1.3 with SecP384r1MLKEM1024 on RDS for PostgreSQL 18",
+            description="Enforce TLS 1.3 with hybrid ML-KEM-768 on RDS for PostgreSQL 18",
             parameters={
                 "rds.force_ssl": "1",
                 "ssl_min_protocol_version": "TLSv1.3",
-                "ssl_groups": "SecP384r1MLKEM1024",
+                "ssl_groups": "X25519MLKEM768:SecP256r1MLKEM768",
             },
         )
 

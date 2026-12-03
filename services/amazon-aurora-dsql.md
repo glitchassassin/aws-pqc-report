@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** No — managed PostgreSQL-compatible endpoints do not yet document or expose PQ-TLS enforcement.
+- **CNSA 2.0 Alignment:** No — unconfirmed; managed PostgreSQL-compatible endpoints do not yet document or expose PQ-TLS enforcement.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — Windows Active Directory auto-enrollment templates target classical RSA/ECDSA certificates.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Windows Active Directory auto-enrollment templates target classical RSA/ECDSA certificates.
 
 ## Documentation
 

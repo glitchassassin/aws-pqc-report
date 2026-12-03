@@ -2,15 +2,16 @@
 
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Migration & Transfer
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `TransferSecurityPolicy-FIPS-2025-03` and `TransferSecurityPolicy-2025-03` for SFTP, including `mlkem1024nistp384-sha384` (with classical fallback).
-- **GovCloud / FIPS:** `TransferSecurityPolicy-FIPS-2025-03` uses FIPS-validated AWS-LC; legacy experimental Kyber policies (`*-Experimental-2023-04`) are deprecated.
+- **CNSA 2.0 Alignment:** ⭐ Yes — SFTP policies `TransferSecurityPolicy-FIPS-2025-03` and `TransferSecurityPolicy-2025-03` support hybrid `mlkem1024nistp384-sha384` (alongside ML-KEM-768 and classical fallback).
+- **GovCloud / FIPS:** `TransferSecurityPolicy-FIPS-2025-03` uses FIPS-validated AWS-LC; AWS GovCloud (US) requires `endpoint_type="VPC"` rather than `PUBLIC`.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS Transfer Family (SFTP) Documentation](https://docs.aws.amazon.com/transfer/latest/userguide/what-is-aws-transfer-family.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_transfer](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_transfer.html)
 - **PQC Documentation:**
-  - [Security policies for AWS Transfer Family](https://docs.aws.amazon.com/transfer/latest/userguide/security-policies.html)
+  - [Post-quantum security policies in AWS Transfer Family](https://docs.aws.amazon.com/transfer/latest/userguide/post-quantum-security-policies.html)
+  - [AWS Transfer Family in AWS GovCloud (US)](https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-tf.html)
   - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Support PQC
@@ -26,7 +27,8 @@ class TransferFamilyPqcStack(Stack):
 
         # Enable hybrid ML-KEM SFTP key exchange (mlkem1024nistp384-sha384,
         # mlkem768nistp256-sha256, mlkem768x25519-sha256) with FIPS validation.
-        # For non-FIPS workloads, use "TransferSecurityPolicy-2025-03".
+        # Note: Commercial deployments can use endpoint_type="PUBLIC";
+        # AWS GovCloud (US) requires endpoint_type="VPC".
         transfer.CfnServer(
             self,
             "PqcSftpServer",

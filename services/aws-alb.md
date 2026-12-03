@@ -2,15 +2,16 @@
 
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ELBSecurityPolicy-TLS13-1-3-CNSA2-INTEROP1-FIPS-PQ-2026-07` (TLS 1.3, `ML-KEM-1024`, `AES-256`, `SHA-384`, FIPS; classical `secp384r1` fallback) and `ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09` (`SecP384r1MLKEM1024`).
-- **GovCloud / FIPS:** FIPS PQ and CNSA 2.0 interop policies (`*-FIPS-PQ-*`) are available; CDK/CloudFormation defaults to legacy non-PQ `ELBSecurityPolicy-2016-08` unless explicitly overridden.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Listener policy `ELBSecurityPolicy-TLS13-1-3-CNSA2-INTEROP1-FIPS-PQ-2026-07` offers pure `ML-KEM-1024` (`AES-256`, `SHA-384`, FIPS) with classical RFC 9151 fallback; `ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09` supports hybrid `SecP384r1MLKEM1024` with classical fallback.
+- **GovCloud / FIPS:** CNSA 2.0 interop and FIPS PQ policies are documented in commercial and AWS GovCloud (US) Regions; console defaults to a PQ policy while CDK/CloudFormation default to classical `ELBSecurityPolicy-2016-08`.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [Elastic Load Balancing — Application Load Balancer (ALB) Documentation](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_elasticloadbalancingv2](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_elasticloadbalancingv2.html)
 - **PQC Documentation:**
-  - [Security policies for your Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html)
+  - [Predefined security policies for Application Load Balancers](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html)
+  - [ALB CNSA 2.0 TLS policies announcement](https://aws.amazon.com/about-aws/whats-new/2026/11/alb-cnsa-2-0-tls-policies/)
   - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Support PQC

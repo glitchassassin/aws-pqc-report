@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — client-side envelope encryption uses `AES-256-GCM` with classical ECDSA P-384/P-256 commitment/signing suites (no ML-DSA signing suite yet).
+- **CNSA 2.0 Alignment:** No — documented AES-GCM suites are unsigned or ECDSA-signed; no native ML-DSA signing suite is listed.
 
 ## Documentation
 

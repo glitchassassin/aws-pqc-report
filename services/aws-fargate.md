@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — serverless container platform does not expose native PQC TLS settings; terminate ingress at ALB/NLB with PQ policies.
+- **CNSA 2.0 Alignment:** No — unconfirmed; serverless container platform does not expose native PQC TLS settings; terminate ingress at ALB/NLB with PQ policies.
 
 ## Documentation
 

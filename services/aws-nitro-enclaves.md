@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — Nitro Enclaves attestation documents use classical ECDSA P-384 signatures and KMS cryptographic attestation uses classical RSA-OAEP.
+- **CNSA 2.0 Alignment:** No — KMS cryptographic attestation supports `RSAES_OAEP_SHA_256` only for attested response wrapping (distinct from KMS API transport and enclave application code).
 
 ## Documentation
 

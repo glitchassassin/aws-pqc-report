@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Migration & Transfer
-- **CNSA 2.0 Alignment:** No — DataSync agent TLS transport does not yet expose ML-KEM PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; DataSync agent TLS transport does not yet expose ML-KEM PQ-TLS configuration.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Developer Tools
-- **CNSA 2.0 Alignment:** No — Git/web/Dev Environment endpoints do not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed (Git, web, and Dev Environments). Lifecycle: closed to new customers November 7, 2025.
 
 ## Documentation
 

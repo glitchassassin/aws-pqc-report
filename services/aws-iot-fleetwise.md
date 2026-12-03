@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — vehicle telemetry edge-to-cloud TLS does not yet support ML-KEM/ML-DSA.
+- **CNSA 2.0 Alignment:** No — unconfirmed for telemetry links. Lifecycle: closed to new customers.
 
 ## Documentation
 

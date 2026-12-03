@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Storage
-- **CNSA 2.0 Alignment:** No — on-premises Outposts S3 endpoints are not listed among AWS's PQ-TLS regional S3 endpoints.
+- **CNSA 2.0 Alignment:** No — unconfirmed; on-premises Outposts S3 endpoints are not listed among AWS's PQ-TLS regional S3 endpoints.
 
 ## Documentation
 

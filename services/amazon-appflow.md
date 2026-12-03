@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Application Integration
-- **CNSA 2.0 Alignment:** No — SaaS connector TLS transport does not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; SaaS connector TLS transport does not expose PQC configuration.
 
 ## Documentation
 

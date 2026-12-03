@@ -2,15 +2,16 @@
 
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** ⭐ Yes — Amazon Linux 2023 (AL2023.12+) supports `update-crypto-policies --set FIPS:PQ` / `DEFAULT:PQ` enabling OpenSSL 3.5+ `SecP384r1MLKEM1024` and `ML-DSA-87`.
-- **GovCloud / FIPS:** `FIPS:PQ` subpolicy is supported on AL2023.12+ AMIs in commercial and AWS GovCloud (US) Regions; EC2 instance metadata/control-plane API endpoints follow AWS's regional PQ-TLS rollout.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Customer-managed Amazon Linux 2023 (AL2023.12+) supports `update-crypto-policies --set FIPS:PQ` / `DEFAULT:PQ` enabling OpenSSL 3.5+, GnuTLS 3.8.10+, and NSS 3.112+ with `ML-DSA-87` and `ML-KEM` hybrid key exchange (kernel FIPS mode is configured separately).
+- **GovCloud / FIPS:** AL2023.12+ AMIs are available in commercial and AWS GovCloud (US) Regions; EC2 control-plane API PQ-TLS is not listed in AWS's readiness table.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon EC2 Documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_ec2](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_ec2.html)
 - **PQC Documentation:**
-  - [Post-quantum cryptography on Amazon Linux 2023](https://docs.aws.amazon.com/linux/al2023/ug/crypto-policies.html)
+  - [Post-quantum cryptography on Amazon Linux 2023](https://docs.aws.amazon.com/linux/al2023/ug/crypto-policies-pq.html)
+  - [FIPS mode on Amazon Linux 2023](https://docs.aws.amazon.com/linux/al2023/ug/fips-mode.html)
   - [AWS Post-Quantum Cryptography](https://aws.amazon.com/security/post-quantum-cryptography/)
 
 ## Python CDK v2 — Support PQC
@@ -28,8 +29,8 @@ class Ec2Al2023PqcStack(Stack):
         user_data.add_commands(
             "dnf -y install crypto-policies-scripts",
             "dnf -y update crypto-policies crypto-policies-scripts",
-            # Enable FIPS + Post-Quantum subpolicy (ML-KEM / ML-DSA in OpenSSL 3.5+, GnuTLS, NSS)
-            # For non-FIPS workloads, use: update-crypto-policies --set DEFAULT:PQ
+            # Enable PQ subpolicy (ML-KEM / ML-DSA-44/65/87 in OpenSSL 3.5+, GnuTLS, NSS).
+            # Note: FIPS:PQ sets crypto-policies; kernel FIPS mode is configured separately.
             "update-crypto-policies --set FIPS:PQ",
         )
 
@@ -40,7 +41,9 @@ class Ec2Al2023PqcStack(Stack):
             instance_type=ec2.InstanceType.of(
                 ec2.InstanceClass.M7G, ec2.InstanceSize.MEDIUM
             ),
-            machine_image=ec2.MachineImage.latest_amazon_linux2023(),
+            machine_image=ec2.MachineImage.latest_amazon_linux2023(
+                cpu_type=ec2.AmazonLinuxCpuType.ARM_64
+            ),
             user_data=user_data,
         )
 ```

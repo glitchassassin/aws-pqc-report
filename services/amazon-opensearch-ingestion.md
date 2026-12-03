@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Data Prepper ingestion pipeline endpoints do not yet expose `Policy-Min-TLS-1-2-FIPS-PQ-2026-10`.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Data Prepper ingestion pipeline endpoints do not yet expose `Policy-Min-TLS-1-2-FIPS-PQ-2026-10`.
 
 ## Documentation
 

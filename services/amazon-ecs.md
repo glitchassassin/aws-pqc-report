@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — service control plane / Service Connect TLS does not expose native PQC policies; front with ALB/NLB PQ policies and bundle PQ-capable libraries in container images.
+- **CNSA 2.0 Alignment:** No — unconfirmed; service control plane / Service Connect TLS does not expose native PQC policies; front with ALB/NLB PQ policies and bundle PQ-capable libraries in container images.
 
 ## Documentation
 

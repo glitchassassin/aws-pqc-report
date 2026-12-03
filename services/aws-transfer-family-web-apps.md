@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Migration & Transfer
-- **CNSA 2.0 Alignment:** No — managed HTTPS browser file-transfer portal does not expose selectable PQ-TLS security policies (unlike Transfer Family SFTP servers).
+- **CNSA 2.0 Alignment:** No — unconfirmed; managed HTTPS browser file-transfer portal does not expose selectable PQ-TLS security policies (unlike Transfer Family SFTP servers).
 
 ## Documentation
 

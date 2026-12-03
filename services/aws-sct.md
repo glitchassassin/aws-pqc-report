@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Migration & Transfer
-- **CNSA 2.0 Alignment:** Not applicable — offline database schema translation desktop tool.
+- **CNSA 2.0 Alignment:** Not applicable to schema translation itself — JDBC database connections depend on the JDBC driver, runtime, and target database TLS support.
 
 ## Documentation
 

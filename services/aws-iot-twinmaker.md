@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — API endpoints do not yet document PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; API endpoints do not yet document PQ-TLS support.
 
 ## Documentation
 

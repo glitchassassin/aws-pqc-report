@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** No — interactive shell WebSocket/TLS sessions do not yet document ML-KEM PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — AWS explicitly documents TLS 1.2 for the managed-node Session Manager channel (other SSM API channels are unconfirmed).
 
 ## Documentation
 

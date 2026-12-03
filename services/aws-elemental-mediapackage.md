@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Media Services
-- **CNSA 2.0 Alignment:** No — origin HTTPS and SPEKE DRM key exchange do not expose PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; origin HTTPS and SPEKE DRM key exchange do not expose PQ-TLS configuration.
 
 ## Documentation
 

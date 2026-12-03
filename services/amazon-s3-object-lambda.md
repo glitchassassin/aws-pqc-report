@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Storage
-- **CNSA 2.0 Alignment:** No — S3 Object Lambda access points invoke AWS Lambda and do not guarantee end-to-end PQ-TLS enforcement.
+- **CNSA 2.0 Alignment:** No — unconfirmed; S3 Object Lambda access points invoke AWS Lambda and do not guarantee end-to-end PQ-TLS enforcement.
 
 ## Documentation
 

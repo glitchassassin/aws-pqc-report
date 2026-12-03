@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — managed Kubernetes API server TLS and cluster PKI use classical RSA/ECDSA without customer-configurable PQC policies.
+- **CNSA 2.0 Alignment:** No — unconfirmed; managed Kubernetes API server TLS and cluster PKI use classical RSA/ECDSA without customer-configurable PQC policies.
 
 ## Documentation
 

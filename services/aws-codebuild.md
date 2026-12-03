@@ -1,11 +1,12 @@
 # AWS CodeBuild
 
-- **Score:** 6 — PQC is not relevant
+- **Score:** 3 — Supports PQC
 - **Category:** Developer Tools
-- **CNSA 2.0 Alignment:** Not applicable — managed build runner (can execute PQC signing/builds via KMS `ML_DSA_87`).
+- **CNSA 2.0 Alignment:** No — service API endpoints support hybrid ML-KEM PQ-TLS (exact groups undocumented).
+- **GovCloud / FIPS:** Hybrid PQ-TLS documented on FIPS and non-FIPS endpoints in commercial and AWS GovCloud (US) Regions.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS CodeBuild Documentation](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_codebuild](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_codebuild.html)
-- **PQC Documentation:** None (service-specific PQC documentation not published)
+- **PQC Documentation:** [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)

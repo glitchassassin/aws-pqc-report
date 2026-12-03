@@ -2,15 +2,16 @@
 
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09` and `ELBSecurityPolicy-TLS13-1-3-PQ-2025-09`, including `SecP384r1MLKEM1024` (with classical fallback).
-- **GovCloud / FIPS:** FIPS PQ policy (`ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09`) is supported; CDK/CloudFormation requires explicit policy selection.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Named PQ policies (e.g., `ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09`, `ELBSecurityPolicy-TLS13-1-3-PQ-2025-09`) support hybrid `SecP384r1MLKEM1024` (with classical fallback).
+- **GovCloud / FIPS:** PQ policies are documented in commercial, AWS GovCloud (US), and China Regions; CDK/CloudFormation default to classical `ELBSecurityPolicy-2016-08` unless overridden.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [Elastic Load Balancing — Network Load Balancer (NLB) Documentation](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_elasticloadbalancingv2](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_elasticloadbalancingv2.html)
 - **PQC Documentation:**
-  - [TLS listeners for your Network Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/create-tls-listener.html)
+  - [Predefined security policies for Network Load Balancers](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/describe-ssl-policies.html)
+  - [NLB post-quantum TLS announcement](https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls/)
   - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Support PQC

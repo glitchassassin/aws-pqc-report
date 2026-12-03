@@ -2,18 +2,18 @@
 
 - **Score:** 2 — Can be configured to enforce PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML_KEM_1024` (`ENCAPSULATE_DECAPSULATE`), `ML_DSA_87` (`SIGN_VERIFY`), `AES-256`, and `SecP384r1MLKEM1024` hybrid PQ-TLS on API endpoints.
-- **GovCloud / FIPS:** ML-KEM and ML-DSA keys are backed by FIPS 140-3 Level 3 HSMs; hybrid PQ-TLS is supported on both standard and FIPS 140-3 endpoints across commercial and AWS GovCloud (US) Regions.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML_KEM_1024` (`ENCAPSULATE_DECAPSULATE`), `ML_DSA_87` (`SIGN_VERIFY`), and `AES-256` key operations (distinct from KMS API TLS transport, where AWS does not document `SecP384r1MLKEM1024`).
+- **GovCloud / FIPS:** ML-KEM and ML-DSA keys are backed by FIPS 140-3 Level 3 HSMs. Unresolved AWS doc conflict on GovCloud FIPS API PQ-TLS: the AWS readiness table lists commercial and GovCloud FIPS/non-FIPS endpoints, while KMS Infrastructure Security states GovCloud FIPS endpoints do not support hybrid PQ-TLS.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS Key Management Service (KMS) Documentation](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_kms](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_kms.html)
 - **PQC Documentation:**
-  - [Post-quantum cryptography in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html)
-  - [ML-DSA keys in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/ml-dsa.html)
-  - [ML-KEM keys in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/ml-kem.html)
-  - [AWS Post-Quantum Cryptography](https://aws.amazon.com/security/post-quantum-cryptography/)
+  - [Post-quantum keys in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/pqkeys.html)
+  - [Post-quantum TLS in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html)
+  - [Infrastructure security in AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/infrastructure-security.html)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Enforce PQC
 
@@ -36,7 +36,9 @@ class KmsPqcStack(Stack):
             enable_key_rotation=False,
         )
 
-        # Enforce CNSA 2.0 ML-KEM-1024 for post-quantum key encapsulation
+        # Enforce CNSA 2.0 ML-KEM-1024 for post-quantum key encapsulation;
+        # the KeySpec itself restricts cryptographic use to ML-KEM-1024, and
+        # the explicit Deny enforces kms:EncapsulationAlgorithm == ML_KEM.
         kem_policy = iam.PolicyDocument(
             statements=[
                 iam.PolicyStatement(
@@ -46,11 +48,14 @@ class KmsPqcStack(Stack):
                     resources=["*"],
                 ),
                 iam.PolicyStatement(
-                    sid="EnforceMlKemEncapsulation",
-                    principals=[iam.AccountRootPrincipal()],
-                    actions=["kms:Encapsulate", "kms:Decapsulate", "kms:GetPublicKey"],
+                    sid="DenyNonMlKemEncapsulation",
+                    effect=iam.Effect.DENY,
+                    principals=[iam.AnyPrincipal()],
+                    actions=["kms:Encapsulate", "kms:Decapsulate"],
                     resources=["*"],
-                    conditions={"StringEquals": {"kms:EncapsulationAlgorithm": "ML_KEM"}},
+                    conditions={
+                        "StringNotEquals": {"kms:EncapsulationAlgorithm": "ML_KEM"}
+                    },
                 ),
             ]
         )

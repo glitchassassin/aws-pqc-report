@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Redshift provisioned/serverless JDBC/ODBC TLS endpoints do not yet expose ML-KEM PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Redshift provisioned/serverless JDBC/ODBC TLS endpoints do not yet expose ML-KEM PQ-TLS configuration.
 
 ## Documentation
 

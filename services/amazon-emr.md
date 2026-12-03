@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — EMR security configurations for in-transit TLS (Hadoop/Spark/HBase) do not yet support ML-KEM/ML-DSA.
+- **CNSA 2.0 Alignment:** No — unconfirmed; EMR security configurations for in-transit TLS (Hadoop/Spark/HBase) do not yet support ML-KEM/ML-DSA.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — standard FreeRTOS TLS/OTA libraries (`corePKCS11`/mbedTLS) target classical ECC/RSA by default.
+- **CNSA 2.0 Alignment:** No — unconfirmed; standard FreeRTOS TLS/OTA libraries (`corePKCS11`/mbedTLS) target classical ECC/RSA by default.
 
 ## Documentation
 

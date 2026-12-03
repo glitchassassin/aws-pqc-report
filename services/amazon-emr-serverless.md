@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — managed Spark/Hive runtime TLS does not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; managed Spark/Hive runtime TLS does not expose PQC configuration.
 
 ## Documentation
 

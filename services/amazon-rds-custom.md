@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** No — managed Oracle/SQL Server RDS Custom engines do not natively support ML-KEM TLS.
+- **CNSA 2.0 Alignment:** No — unconfirmed; managed Oracle/SQL Server RDS Custom engines do not natively support ML-KEM TLS.
 
 ## Documentation
 

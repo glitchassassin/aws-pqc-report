@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — Managed Microsoft AD / AD Connector LDAPS and Kerberos do not yet support NIST PQC.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Managed Microsoft AD / AD Connector LDAPS and Kerberos do not yet support NIST PQC.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — DataZone portal and API endpoints do not yet document PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; DataZone portal and API endpoints do not yet document PQ-TLS support.
 
 ## Documentation
 

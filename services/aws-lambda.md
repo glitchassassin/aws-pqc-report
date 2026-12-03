@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — Function URL TLS termination and code-signing (via AWS Signer) do not expose PQC enforcement; outbound PQC depends on bundled runtime/SDKs (e.g., AWS SDK CRT / OpenSSL 3.5+).
+- **CNSA 2.0 Alignment:** No — unconfirmed; Function URL TLS termination and code-signing (via AWS Signer) do not expose PQC enforcement; outbound PQC depends on bundled runtime/SDKs (e.g., AWS SDK CRT / OpenSSL 3.5+).
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — secure tunneling and OTA job signing rely on classical TLS/ECDSA/RSA.
+- **CNSA 2.0 Alignment:** No — unconfirmed; secure tunneling and OTA job signing rely on classical TLS/ECDSA/RSA.
 
 ## Documentation
 

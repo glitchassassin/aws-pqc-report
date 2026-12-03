@@ -2,8 +2,8 @@
 
 - **Score:** 3 — Supports PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — service/control-plane endpoints support hybrid PQ-TLS (`ML-KEM-768`); SAML/OIDC federation signatures remain classical RSA/ECDSA.
-- **GovCloud / FIPS:** Verify AWS GovCloud (US) endpoint PQ-TLS parity.
+- **CNSA 2.0 Alignment:** No — service API endpoints support hybrid ML-KEM PQ-TLS (exact groups undocumented); trusted-token-issuer JWTs use RS256.
+- **GovCloud / FIPS:** Hybrid PQ-TLS is documented on both FIPS and non-FIPS endpoints in commercial and AWS GovCloud (US) Regions.
 
 ## Documentation
 

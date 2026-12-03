@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** No — DNS-over-HTTPS (DoH) resolver endpoints do not expose PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; DNS-over-HTTPS (DoH) resolver endpoints do not expose PQ-TLS configuration.
 
 ## Documentation
 

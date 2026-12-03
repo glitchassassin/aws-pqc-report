@@ -1,11 +1,12 @@
 # Amazon WorkSpaces Thin Client
 
-- **Score:** 5 — Does not support PQC
+- **Score:** 3 — Supports PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — thin-client device attestation and streaming TLS do not yet support ML-KEM/ML-DSA.
+- **CNSA 2.0 Alignment:** No — control-plane API endpoints support hybrid ML-KEM PQ-TLS; device attestation and streaming are unconfirmed. Lifecycle: end of support March 31, 2027.
+- **GovCloud / FIPS:** Control-plane hybrid PQ-TLS documented in commercial and AWS GovCloud (US) Regions with FIPS as applicable.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon WorkSpaces Thin Client Documentation](https://docs.aws.amazon.com/workspaces-thin-client/latest/ag/what-is-workspaces-thin-client.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_workspacesthinclient](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_workspacesthinclient.html)
-- **PQC Documentation:** None (service-specific PQC documentation not published)
+- **PQC Documentation:** [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)

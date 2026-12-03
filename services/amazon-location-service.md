@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Frontend Web & Mobile
-- **CNSA 2.0 Alignment:** No — geospatial API endpoints do not yet document PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; geospatial API endpoints do not yet document PQ-TLS support.
 
 ## Documentation
 

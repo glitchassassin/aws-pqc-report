@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — WebRTC DTLS-SRTP and SIP-TLS media transport do not yet support ML-KEM.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Meetings use secure WebSockets/DTLS and Voice Connector uses TLS 1.2/1.3 SIP signaling with SRTP media without documented ML-KEM support.
 
 ## Documentation
 

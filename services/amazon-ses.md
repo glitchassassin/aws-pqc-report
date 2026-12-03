@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — SMTP STARTTLS, DKIM (RSA-2048), and SES API endpoints do not yet expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; SMTP STARTTLS, DKIM (RSA-2048), and SES API endpoints do not yet expose PQC configuration.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** No — cluster TLS in-transit encryption does not yet expose ML-KEM PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; cluster TLS in-transit encryption does not yet expose ML-KEM PQ-TLS configuration.
 
 ## Documentation
 

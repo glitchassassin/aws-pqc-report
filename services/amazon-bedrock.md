@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Machine Learning & Generative AI
-- **CNSA 2.0 Alignment:** No — Bedrock inference/control API endpoints do not yet document hybrid PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Bedrock inference/control API endpoints do not yet document hybrid PQ-TLS support.
 
 ## Documentation
 

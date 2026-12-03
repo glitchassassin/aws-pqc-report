@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** Not applicable — L3 regional routing hub (attached Site-to-Site VPN tunnels are scored separately).
+- **CNSA 2.0 Alignment:** Not applicable to L3 routing — native inter-Region/attachment encryption is symmetric (separate from attached Site-to-Site VPN ML-KEM tunnels; Transit Gateway API PQ-TLS unconfirmed).
 
 ## Documentation
 

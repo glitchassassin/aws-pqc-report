@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — does not yet expose configurable PQ-TLS endpoint security policies.
+- **CNSA 2.0 Alignment:** No — unconfirmed; does not yet expose configurable PQ-TLS endpoint security policies.
 
 ## Documentation
 

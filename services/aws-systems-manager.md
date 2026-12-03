@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** No — Session Manager, Parameter Store, and SSM Agent TLS endpoints do not yet document hybrid PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Session Manager, Parameter Store, and SSM Agent TLS endpoints do not yet document hybrid PQ-TLS support.
 
 ## Documentation
 

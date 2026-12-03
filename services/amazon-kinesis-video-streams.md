@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — video streaming TLS/WebRTC DTLS does not yet support ML-KEM.
+- **CNSA 2.0 Alignment:** No — unconfirmed; video streaming TLS/WebRTC DTLS does not yet support ML-KEM.
 
 ## Documentation
 

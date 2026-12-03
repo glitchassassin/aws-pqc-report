@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Glue JDBC/ETL TLS connections and API endpoints do not yet expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Glue JDBC/ETL TLS connections and API endpoints do not yet expose PQC configuration.
 
 ## Documentation
 

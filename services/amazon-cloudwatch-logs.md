@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** No — log ingestion API endpoints do not yet document hybrid PQ-TLS support.
+- **CNSA 2.0 Alignment:** No — unconfirmed; log ingestion API endpoints do not yet document hybrid PQ-TLS support.
 
 ## Documentation
 

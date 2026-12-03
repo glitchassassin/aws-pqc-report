@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — remote display streaming TLS protocol does not yet document native ML-KEM configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; remote display streaming TLS protocol does not yet document native ML-KEM configuration.
 
 ## Documentation
 

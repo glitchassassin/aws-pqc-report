@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Developer Tools
-- **CNSA 2.0 Alignment:** Not applicable — distributed request tracing service.
+- **CNSA 2.0 Alignment:** Not applicable to tracing metadata (ingestion/query API PQ-TLS unconfirmed). Lifecycle: X-Ray SDK and daemon entered maintenance mode February 25, 2026.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Application Integration
-- **CNSA 2.0 Alignment:** No — Airflow web server TLS endpoint does not expose PQ-TLS security policy configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Airflow web server TLS endpoint does not expose PQ-TLS security policy configuration.
 
 ## Documentation
 

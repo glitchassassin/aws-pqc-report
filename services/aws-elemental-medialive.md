@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Media Services
-- **CNSA 2.0 Alignment:** No — RTMPS/HLS/SRT live media transport uses classical TLS/AES without ML-KEM.
+- **CNSA 2.0 Alignment:** No — unconfirmed; RTMPS/HLS/SRT live media transport uses classical TLS/AES without ML-KEM.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Business Applications & End User Computing
-- **CNSA 2.0 Alignment:** No — end-to-end encryption uses `AES-256` with classical ECDH key agreement (no ML-KEM ratchet/key agreement documented).
+- **CNSA 2.0 Alignment:** No — unconfirmed; end-to-end encryption uses `AES-256` with classical ECDH key agreement (no ML-KEM ratchet/key agreement documented).
 
 ## Documentation
 

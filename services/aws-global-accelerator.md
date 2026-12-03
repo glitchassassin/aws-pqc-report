@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** Not applicable — L3/L4 Anycast pass-through proxy; TLS terminates on backend ALB, NLB, or EC2.
+- **CNSA 2.0 Alignment:** Not applicable to transport proxying — terminates and re-establishes TCP at the edge while application TLS terminates on the backend endpoint (Global Accelerator management API PQ-TLS is unconfirmed).
 
 ## Documentation
 

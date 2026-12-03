@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — hardware connectivity modules use classical ECC/TLS credentials.
+- **CNSA 2.0 Alignment:** No — unconfirmed; hardware connectivity modules use classical ECC/TLS credentials.
 
 ## Documentation
 

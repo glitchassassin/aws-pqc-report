@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Firehose ingestion and HTTP delivery endpoints do not yet expose PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Firehose ingestion and HTTP delivery endpoints do not yet expose PQ-TLS configuration.
 
 ## Documentation
 

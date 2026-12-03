@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Internet of Things (IoT)
-- **CNSA 2.0 Alignment:** No — OPC-UA/edge gateway TLS and API endpoints do not yet support ML-KEM/ML-DSA.
+- **CNSA 2.0 Alignment:** No — unconfirmed; OPC-UA/edge gateway TLS and API endpoints do not yet support ML-KEM/ML-DSA.
 
 ## Documentation
 

@@ -2,17 +2,19 @@
 
 - **Score:** 2 — Can be configured to enforce PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML_DSA_87` (as well as `ML_DSA_44` and `ML_DSA_65`) for root/subordinate CAs and issued X.509 certificates.
-- **GovCloud / FIPS:** ML-DSA CAs are backed by FIPS-validated HSMs; verify AWS GovCloud (US) Regional availability for `ML_DSA_*` key algorithms before deployment.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML_DSA_87` (plus `ML_DSA_44` and `ML_DSA_65`) for root/subordinate CAs and issued X.509 certificates; enforce CSR subject keys via `acm-pca:x509Key/algorithm` (`ML-DSA-87`).
+- **GovCloud / FIPS:** ML-DSA Private CA and hybrid PQ-TLS on Private CA API endpoints (FIPS & non-FIPS) are documented in commercial and AWS GovCloud (US) Regions.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS Private Certificate Authority (Private CA) Documentation](https://docs.aws.amazon.com/privateca/latest/userguide/PcaWelcome.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_acmpca](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_acmpca.html)
 - **PQC Documentation:**
-  - [Post-quantum cryptography in AWS Private CA](https://docs.aws.amazon.com/privateca/latest/userguide/PcaCreateCa.html)
+  - [Private CA Certificate Guard condition keys](https://docs.aws.amazon.com/privateca/latest/userguide/certguard-condition-keys.html)
+  - [Private CA Certificate Guard example policies](https://docs.aws.amazon.com/privateca/latest/userguide/certguard-example-policies.html)
+  - [AWS Private CA ML-DSA launch announcement](https://aws.amazon.com/about-aws/whats-new/2025/11/aws-private-ca-post-quantum-digital-certificates/)
   - [Post-quantum (ML-DSA) code signing with AWS Private CA & AWS KMS](https://aws.amazon.com/blogs/security/post-quantum-ml-dsa-code-signing-with-aws-private-ca-and-aws-kms/)
-  - [AWS Post-Quantum Cryptography](https://aws.amazon.com/security/post-quantum-cryptography/)
+  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Enforce PQC
 
@@ -25,7 +27,7 @@ class PrivateCaPqcStack(Stack):
     def __init__(self, scope: Construct, construct_id: str, **kwargs) -> None:
         super().__init__(scope, construct_id, **kwargs)
 
-        # Enforce CNSA 2.0 ML-DSA-87 on Private CA root/subordinate authority
+        # Create and activate a CNSA 2.0 ML-DSA-87 Root Private CA
         ca = acmpca.CfnCertificateAuthority(
             self,
             "MlDsa87RootCa",
@@ -39,18 +41,47 @@ class PrivateCaPqcStack(Stack):
             ),
         )
 
-        # Enforce ML-DSA-only certificate issuance via IAM policy condition
-        iam.ManagedPolicy(
+        root_cert = acmpca.CfnCertificate(
             self,
-            "EnforceMlDsaIssuancePolicy",
-            statements=[
-                iam.PolicyStatement(
-                    actions=["acm-pca:IssueCertificate"],
-                    resources=[ca.attr_arn],
-                    conditions={
-                        "StringLike": {"acm-pca:x509Key/algorithm": "ML_DSA_*"}
-                    },
-                )
-            ],
+            "MlDsa87RootCert",
+            certificate_authority_arn=ca.attr_arn,
+            certificate_signing_request=ca.attr_certificate_signing_request,
+            signing_algorithm="ML_DSA_87",
+            template_arn="arn:aws:acm-pca:::template/RootCACertificate/V1",
+            validity=acmpca.CfnCertificate.ValidityProperty(type="YEARS", value=10),
+        )
+
+        acmpca.CfnCertificateAuthorityActivation(
+            self,
+            "MlDsa87RootCaActivation",
+            certificate_authority_arn=ca.attr_arn,
+            certificate=root_cert.attr_certificate,
+            status="ACTIVE",
+        )
+
+        # Enforce ML-DSA-87 CSR public keys via an explicit Deny policy (hyphenated value)
+        # Attach this policy to issuing IAM roles/principals or an SCP.
+        issuing_role = iam.Role(
+            self,
+            "MlDsa87CertIssuerRole",
+            assumed_by=iam.AccountRootPrincipal(),
+        )
+        issuing_role.add_to_policy(
+            iam.PolicyStatement(
+                effect=iam.Effect.ALLOW,
+                actions=["acm-pca:IssueCertificate", "acm-pca:GetCertificate"],
+                resources=[ca.attr_arn],
+            )
+        )
+        issuing_role.add_to_policy(
+            iam.PolicyStatement(
+                sid="DenyNonMlDsa87SubjectKeys",
+                effect=iam.Effect.DENY,
+                actions=["acm-pca:IssueCertificate"],
+                resources=[ca.attr_arn],
+                conditions={
+                    "StringNotEquals": {"acm-pca:x509Key/algorithm": "ML-DSA-87"}
+                },
+            )
         )
 ```

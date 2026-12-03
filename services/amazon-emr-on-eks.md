@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Spark job TLS/EKS integration does not expose PQC configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Spark job TLS/EKS integration does not expose PQC configuration.
 
 ## Documentation
 

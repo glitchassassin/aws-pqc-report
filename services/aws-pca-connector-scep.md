@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — SCEP (RFC 8894) mobile device enrollment uses classical RSA/PKCS#7.
+- **CNSA 2.0 Alignment:** No — supports RSA and ECDSA certificates; ML-DSA is not listed for SCEP connector enrollment.
 
 ## Documentation
 

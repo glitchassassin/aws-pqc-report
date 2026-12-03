@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Redshift Serverless endpoints do not yet expose ML-KEM PQ-TLS configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Redshift Serverless endpoints do not yet expose ML-KEM PQ-TLS configuration.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Media Services
-- **CNSA 2.0 Alignment:** No — playback HTTPS endpoints do not expose PQ-TLS policy selection.
+- **CNSA 2.0 Alignment:** No — unconfirmed; playback HTTPS endpoints do not expose PQ-TLS policy selection.
 
 ## Documentation
 

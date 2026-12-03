@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Frontend Web & Mobile
-- **CNSA 2.0 Alignment:** No — Amplify Hosting custom domain TLS policies are managed without customer-configurable PQ-TLS enforcement (CloudFront edge underneath negotiates PQ-TLS opportunistically).
+- **CNSA 2.0 Alignment:** No — unconfirmed; Amplify Hosting fronts with Amazon CloudFront (which negotiates viewer-side hybrid ML-KEM-768 opportunistically), but Amplify does not document or expose direct PQ-TLS policy controls.
 
 ## Documentation
 

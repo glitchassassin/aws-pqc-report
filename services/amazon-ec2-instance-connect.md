@@ -1,11 +1,12 @@
 # Amazon EC2 Instance Connect
 
-- **Score:** 5 — Does not support PQC
+- **Score:** 3 — Supports PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — EC2 Instance Connect Endpoints and ephemeral SSH keys use classical RSA/ECDSA/Ed25519.
+- **CNSA 2.0 Alignment:** No — control-plane API endpoints support hybrid ML-KEM PQ-TLS; pushed ephemeral SSH authentication keys remain RSA/Ed25519.
+- **GovCloud / FIPS:** Control-plane hybrid PQ-TLS documented in commercial and AWS GovCloud (US) Regions with FIPS as applicable.
 
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon EC2 Instance Connect Documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-methods.html)
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_ec2](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_ec2.html)
-- **PQC Documentation:** None (service-specific PQC documentation not published)
+- **PQC Documentation:** [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** No — OpenVPN-based TLS transport does not yet expose ML-KEM hybrid key exchange configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; OpenVPN-based TLS transport does not yet expose ML-KEM hybrid key exchange configuration.
 
 ## Documentation
 

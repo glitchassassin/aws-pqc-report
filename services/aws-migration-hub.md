@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Migration & Transfer
-- **CNSA 2.0 Alignment:** Not applicable — migration progress tracking dashboard.
+- **CNSA 2.0 Alignment:** Not applicable to tracking dashboard (management API PQ-TLS unconfirmed). Lifecycle: closed to new customers November 7, 2025.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Compute
-- **CNSA 2.0 Alignment:** No — managed platform defaults do not enable PQC; configure underlying ALB listeners with PQ policies if used.
+- **CNSA 2.0 Alignment:** No — unconfirmed; managed platform defaults do not enable PQC; configure underlying ALB listeners with PQ policies if used.
 
 ## Documentation
 

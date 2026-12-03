@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Analytics
-- **CNSA 2.0 Alignment:** No — Kafka broker TLS and mTLS (via Private CA) do not yet expose ML-KEM/ML-DSA configuration.
+- **CNSA 2.0 Alignment:** No — unconfirmed; Kafka broker TLS and mTLS (via Private CA) do not yet expose ML-KEM/ML-DSA configuration.
 
 ## Documentation
 

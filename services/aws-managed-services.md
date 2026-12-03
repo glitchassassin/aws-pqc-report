@@ -2,7 +2,7 @@
 
 - **Score:** 6 — PQC is not relevant
 - **Category:** Management & Governance
-- **CNSA 2.0 Alignment:** Not applicable — operational management service.
+- **CNSA 2.0 Alignment:** Not applicable — managed operations offering. Lifecycle: AMS Advanced reaches end of support June 30, 2027 (AMS Accelerate remains available).
 
 ## Documentation
 

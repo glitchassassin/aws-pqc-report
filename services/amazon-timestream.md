@@ -2,7 +2,7 @@
 
 - **Score:** 5 — Does not support PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** No — LiveAnalytics and InfluxDB TLS endpoints do not yet expose ML-KEM PQ-TLS.
+- **CNSA 2.0 Alignment:** No — unconfirmed; LiveAnalytics and InfluxDB TLS endpoints do not yet expose ML-KEM PQ-TLS.
 
 ## Documentation
 

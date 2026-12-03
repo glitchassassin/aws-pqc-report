@@ -2,8 +2,8 @@
 
 - **Score:** 3 — Supports PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** No — service API endpoints support hybrid PQ-TLS (`X25519MLKEM768` / `ML-KEM-768`) without CNSA 2.0 `ML-KEM-1024` enforcement.
-- **GovCloud / FIPS:** Hybrid PQ-TLS is rolled out on commercial IAM endpoints; verify FIPS/GovCloud endpoint parity.
+- **CNSA 2.0 Alignment:** No — service API endpoints support hybrid ML-KEM PQ-TLS (exact groups undocumented) with classical fallback.
+- **GovCloud / FIPS:** Hybrid PQ-TLS is documented on both FIPS and non-FIPS endpoints in commercial and AWS GovCloud (US) Regions.
 
 ## Documentation
 
