@@ -2,7 +2,7 @@
 
 The [NSA released guidance](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) on Dec 1st, 2026, urging organizations to push towards post-quantum cryptography, ideally the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0).
 
-Below, we track which AWS services enforce or support post-quantum encryption (NIST-standardized PQC such as ML-KEM-768 / ML-DSA, with a ⭐ for CNSA 2.0). Click through for more details, links to documentation, and, where configuration is required, sample CDK configurations.
+Below, we track which AWS services enforce or support post-quantum encryption (at least NIST-standardized PQC such as ML-KEM-768 / ML-DSA, with a ⭐ for CNSA 2.0). Click through for more details, links to documentation, and, where configuration is required, sample CDK configurations.
 
 This report was compiled Dec 3rd, 2026. Findings are based on AWS documentation alone, and have not been tested.
 
