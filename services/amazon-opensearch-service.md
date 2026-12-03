@@ -3,7 +3,7 @@
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Analytics
 - **CNSA 2.0 Alignment:** No — `Policy-Min-TLS-1-2-FIPS-PQ-2026-10` supports FIPS and hybrid PQ TLS 1.2/1.3 with classical fallback; exact PQ key-exchange groups are undocumented.
-- **GovCloud / FIPS:** FIPS PQ policy `Policy-Min-TLS-1-2-FIPS-PQ-2026-10` is documented in the API/CloudFormation schema; GovCloud rollout parity is undocumented.
+- **GovCloud / FIPS:** FIPS PQ policy `Policy-Min-TLS-1-2-FIPS-PQ-2026-10` is documented in the OpenSearch API/CloudFormation schema (not listed on AWS's readiness page); GovCloud rollout parity is undocumented.
 
 ## Documentation
 
@@ -12,7 +12,6 @@
 - **PQC Documentation:**
   - [OpenSearch API: DomainEndpointOptions](https://docs.aws.amazon.com/opensearch-service/latest/APIReference/API_DomainEndpointOptions.html)
   - [CloudFormation: DomainEndpointOptions](https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-opensearchservice-domain-domainendpointoptions.html)
-  - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Support PQC
 

@@ -7,5 +7,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon Bedrock AgentCore Documentation](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html)
-- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_bedrock](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_bedrock.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_bedrockagentcore](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_bedrockagentcore.html)
 - **PQC Documentation:** None (service-specific PQC documentation not published)

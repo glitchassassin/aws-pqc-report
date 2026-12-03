@@ -8,7 +8,7 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon S3 Vectors Documentation](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors.html)
-- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_s3](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_s3.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_s3vectors](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_s3vectors.html)
 - **PQC Documentation:**
   - [Using hybrid post-quantum TLS with Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryptionInTransit.PQ-TLS.html)
   - [Amazon S3 Vectors in AWS GovCloud (US)](https://aws.amazon.com/about-aws/whats-new/2026/07/s3-vectors-available-aws-govcloud-regions/)

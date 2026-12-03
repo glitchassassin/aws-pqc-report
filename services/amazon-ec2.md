@@ -32,6 +32,8 @@ class Ec2Al2023PqcStack(Stack):
             # Enable PQ subpolicy (ML-KEM / ML-DSA-44/65/87 in OpenSSL 3.5+, GnuTLS, NSS).
             # Note: FIPS:PQ sets crypto-policies; kernel FIPS mode is configured separately.
             "update-crypto-policies --set FIPS:PQ",
+            # Reboot so already-running services (such as sshd) adopt the updated policy.
+            "reboot",
         )
 
         ec2.Instance(

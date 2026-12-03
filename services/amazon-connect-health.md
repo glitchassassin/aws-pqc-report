@@ -8,5 +8,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon Connect Health Documentation](https://docs.aws.amazon.com/connecthealth/latest/userguide/what-is-connect-health.html)
-- **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_healthagent](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_healthagent.html)
 - **PQC Documentation:** [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)

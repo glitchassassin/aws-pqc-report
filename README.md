@@ -14,7 +14,6 @@
 | --- | --- | --- | --- |
 | [Amazon Aurora PostgreSQL](services/amazon-aurora-postgresql.md) | Databases | 2 — Can be configured to enforce PQC | — |
 | [Amazon RDS for PostgreSQL](services/amazon-rds-for-postgresql.md) | Databases | 2 — Can be configured to enforce PQC | — |
-| [AWS CloudHSM](services/aws-cloudhsm.md) | Security, Identity, & Compliance | 2 — Can be configured to enforce PQC | ⭐ |
 | [AWS IAM Roles Anywhere](services/aws-iam-roles-anywhere.md) | Security, Identity, & Compliance | 2 — Can be configured to enforce PQC | ⭐ |
 | [AWS Key Management Service (KMS)](services/aws-kms.md) | Security, Identity, & Compliance | 2 — Can be configured to enforce PQC | ⭐ |
 | [AWS Private Certificate Authority (Private CA)](services/aws-private-ca.md) | Security, Identity, & Compliance | 2 — Can be configured to enforce PQC | ⭐ |
@@ -122,6 +121,7 @@
 | [Amazon API Gateway (REST APIs)](services/amazon-api-gateway-rest.md) | Networking & Content Delivery | 4 — Can be configured to support PQC | — |
 | [Amazon EC2](services/amazon-ec2.md) | Compute | 4 — Can be configured to support PQC | ⭐ |
 | [Amazon OpenSearch Service](services/amazon-opensearch-service.md) | Analytics | 4 — Can be configured to support PQC | — |
+| [AWS CloudHSM](services/aws-cloudhsm.md) | Security, Identity, & Compliance | 4 — Can be configured to support PQC | ⭐ |
 | [AWS Transfer Family (SFTP)](services/aws-transfer-family-sftp.md) | Migration & Transfer | 4 — Can be configured to support PQC | ⭐ |
 | [Elastic Load Balancing — Application Load Balancer (ALB)](services/aws-alb.md) | Networking & Content Delivery | 4 — Can be configured to support PQC | ⭐ |
 | [Elastic Load Balancing — Network Load Balancer (NLB)](services/aws-nlb.md) | Networking & Content Delivery | 4 — Can be configured to support PQC | ⭐ |

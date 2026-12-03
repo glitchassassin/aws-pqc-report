@@ -7,5 +7,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS Outposts Documentation](https://docs.aws.amazon.com/outposts/latest/userguide/what-is-outposts.html)
-- **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_outposts](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_outposts.html)
 - **PQC Documentation:** None (service-specific PQC documentation not published)

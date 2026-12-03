@@ -7,5 +7,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS Elastic Disaster Recovery (DRS) Documentation](https://docs.aws.amazon.com/drs/latest/userguide/what-is-drs.html)
-- **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_drs](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_drs.html)
 - **PQC Documentation:** [Infrastructure security in AWS Elastic Disaster Recovery](https://docs.aws.amazon.com/drs/latest/userguide/infrastructure-security.html)

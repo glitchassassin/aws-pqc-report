@@ -2,7 +2,7 @@
 
 - **Score:** 3 — Supports PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** No — RDS for MariaDB 12.3.3+ (and 11.8.9+) automatically negotiate hybrid ML-KEM-768 over TLS 1.3 with classical fallback (verify via `ssl_named_group`); `ML-KEM-1024` and PQ-only enforcement are not documented.
+- **CNSA 2.0 Alignment:** No — RDS for MariaDB 12.3.3+, 11.8.9+, and 11.4.13+ automatically negotiate hybrid ML-KEM-768 over TLS 1.3 with classical fallback (verify via `Ssl_named_group`); `ML-KEM-1024` and PQ-only enforcement are not documented.
 
 ## Documentation
 

@@ -34,6 +34,8 @@ class ApiGatewayRestPqcStack(Stack):
         # Configure enhanced FIPS + PFS + hybrid PQ TLS policy on a Regional custom domain.
         # Use CfnDomainName (not private-only CfnDomainNameV2) for Regional endpoints;
         # EndpointAccessMode is required for SecurityPolicy_* policies.
+        # Map your REST API to this custom domain (e.g., via CfnBasePathMapping) and
+        # disable the default execute-api endpoint (which defaults to TLS_1_0).
         apigateway.CfnDomainName(
             self,
             "PqcApiCustomDomain",

@@ -2,7 +2,7 @@
 
 - **Score:** 2 — Can be configured to enforce PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML_DSA_87` CA trust anchors (AWS Private CA or external CA bundle) and ML-DSA end-entity certificates; requires Credential Helper v1.8.0+ and a role trust policy scoped to the ML-DSA trust anchor.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML_DSA_87` CA trust anchors and ML-DSA end-entity certificates (requires Credential Helper v1.8.0+); enforcing ML-DSA client auth requires scoping the role to the trust anchor AND denying non-`ML-DSA-87` CSR issuance on that CA via SCP/RCP (`acm-pca:x509Key/algorithm`).
 - **GovCloud / FIPS:** ML-DSA certificate authentication and hybrid PQ-TLS on API endpoints (FIPS & non-FIPS) are documented in commercial and AWS GovCloud (US) Regions.
 
 ## Documentation
@@ -13,6 +13,7 @@
   - [IAM Roles Anywhere ML-DSA launch announcement](https://aws.amazon.com/about-aws/whats-new/2026/03/iam-roles-anywhere-post-quantum-digital-certificates/)
   - [IAM Roles Anywhere trust model](https://docs.aws.amazon.com/rolesanywhere/latest/userguide/trust-model.html)
   - [IAM Roles Anywhere Credential Helper](https://docs.aws.amazon.com/rolesanywhere/latest/userguide/credential-helper.html)
+  - [Private CA Certificate Guard condition keys](https://docs.aws.amazon.com/privateca/latest/userguide/certguard-condition-keys.html)
   - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Enforce PQC
@@ -23,12 +24,19 @@ from aws_cdk import (
     Stack,
     aws_acmpca as acmpca,
     aws_iam as iam,
+    aws_organizations as organizations,
     aws_rolesanywhere as rolesanywhere,
 )
 
 
 class RolesAnywherePqcStack(Stack):
-    def __init__(self, scope: Construct, construct_id: str, **kwargs) -> None:
+    def __init__(
+        self,
+        scope: Construct,
+        construct_id: str,
+        org_target_id: str,
+        **kwargs,
+    ) -> None:
         super().__init__(scope, construct_id, **kwargs)
 
         # Create and activate an ML-DSA-87 Private CA as the exclusive root of trust
@@ -63,6 +71,33 @@ class RolesAnywherePqcStack(Stack):
             status="ACTIVE",
         )
 
+        # Deny issuing non-ML-DSA-87 leaf certificates from this CA via SCP (or RCP /
+        # issuing-principal Deny). Roles Anywhere validates request signatures based on
+        # the end-entity key type, so enforcement depends on restricting issued leaf keys.
+        organizations.CfnPolicy(
+            self,
+            "DenyNonMlDsa87LeafCertsScp",
+            name="DenyNonMlDsa87RolesAnywhereCerts",
+            description="Require ML-DSA-87 end-entity keys for the Roles Anywhere trust anchor CA",
+            type="SERVICE_CONTROL_POLICY",
+            target_ids=[org_target_id],
+            content=iam.PolicyDocument(
+                statements=[
+                    iam.PolicyStatement(
+                        sid="DenyNonMlDsa87SubjectKeys",
+                        effect=iam.Effect.DENY,
+                        actions=["acm-pca:IssueCertificate"],
+                        resources=[pqc_ca.attr_arn],
+                        conditions={
+                            "StringNotEquals": {
+                                "acm-pca:x509Key/algorithm": "ML-DSA-87"
+                            }
+                        },
+                    )
+                ]
+            ).to_json(),
+        )
+
         trust_anchor = rolesanywhere.CfnTrustAnchor(
             self,
             "MlDsaTrustAnchor",
@@ -75,7 +110,7 @@ class RolesAnywherePqcStack(Stack):
                 ),
             ),
         )
-        trust_anchor.add_dependency(activation)
+        trust_anchor.add_resource_dependency(activation)
 
         # Grant all required Roles Anywhere STS actions scoped to this ML-DSA trust anchor.
         # Workloads must use IAM Roles Anywhere Credential Helper v1.8.0+ with ML-DSA certs.
@@ -99,11 +134,12 @@ class RolesAnywherePqcStack(Stack):
             )
         )
 
-        rolesanywhere.CfnProfile(
+        profile = rolesanywhere.CfnProfile(
             self,
             "PqcRolesAnywhereProfile",
             name="pqc-workload-profile",
             enabled=True,
             role_arns=[workload_role.role_arn],
-        ).add_dependency(trust_anchor)
+        )
+        profile.add_resource_dependency(trust_anchor)
 ```

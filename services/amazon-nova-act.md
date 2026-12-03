@@ -7,5 +7,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [Amazon Nova Act Documentation](https://docs.aws.amazon.com/nova-act/)
-- **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_novaact](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_novaact.html)
 - **PQC Documentation:** None (service-specific PQC documentation not published)

@@ -1,9 +1,9 @@
 # AWS CloudHSM
 
-- **Score:** 2 — Can be configured to enforce PQC
+- **Score:** 4 — Can be configured to support PQC
 - **Category:** Security, Identity, & Compliance
-- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML-DSA-87` (plus `ML-DSA-44` and `ML-DSA-65`) on `hsm2m.medium` clusters (available in FIPS mode since September 1, 2026); clusters can also host classical keys.
-- **GovCloud / FIPS:** `hsm2m.medium` FIPS clusters and control-plane hybrid PQ-TLS (FIPS & non-FIPS) are documented in commercial and AWS GovCloud (US) Regions.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Supports `ML-DSA-87` (plus `ML-DSA-44` and `ML-DSA-65`) on `hsm2m.medium` clusters in FIPS mode (since September 1, 2026); FIPS mode allows classical keys to coexist with no documented key-type enforcement control.
+- **GovCloud / FIPS:** `hsm2m.medium` FIPS clusters and control-plane hybrid PQ-TLS (FIPS & non-FIPS) are documented in commercial and AWS GovCloud (US) Regions; `CfnCluster` provisions the cluster shell only (HSM creation, initialization, and activation are separate steps).
 
 ## Documentation
 
@@ -15,7 +15,7 @@
   - [AWS CloudHSM in AWS GovCloud (US)](https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-cloudhsm.html)
   - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
-## Python CDK v2 — Enforce PQC
+## Python CDK v2 — Support PQC
 
 ```python
 from constructs import Construct
@@ -32,9 +32,10 @@ class CloudHsmPqcStack(Stack):
     ) -> None:
         super().__init__(scope, construct_id, **kwargs)
 
-        # Provision an hsm2m.medium cluster in FIPS mode (ML-DSA-44/65/87 supported in
-        # FIPS mode starting September 1, 2026). After cluster activation, create an
-        # ML-DSA-87 signing key pair via CloudHSM CLI:
+        # Provision an hsm2m.medium cluster shell in FIPS mode (ML-DSA-44/65/87 supported
+        # in FIPS mode starting September 1, 2026; classical keys can coexist).
+        # Creating HSM instances, initializing, and activating the cluster are separate
+        # post-deployment steps, after which you can generate an ML-DSA-87 key pair via CLI:
         #   key generate-asymmetric-pair ml-dsa \
         #     --mldsa-algorithm ML-DSA-87 \
         #     --public-label pqc-signing-pub \

@@ -3,7 +3,7 @@
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Migration & Transfer
 - **CNSA 2.0 Alignment:** ⭐ Yes — SFTP policies `TransferSecurityPolicy-FIPS-2025-03` and `TransferSecurityPolicy-2025-03` support hybrid `mlkem1024nistp384-sha384` (alongside ML-KEM-768 and classical fallback).
-- **GovCloud / FIPS:** `TransferSecurityPolicy-FIPS-2025-03` uses FIPS-validated AWS-LC; AWS GovCloud (US) requires `endpoint_type="VPC"` rather than `PUBLIC`.
+- **GovCloud / FIPS:** `TransferSecurityPolicy-FIPS-2025-03` uses FIPS-validated AWS-LC; AWS GovCloud (US) requires `endpoint_type="VPC"` with `endpoint_details` rather than `PUBLIC`.
 
 ## Documentation
 
@@ -27,8 +27,9 @@ class TransferFamilyPqcStack(Stack):
 
         # Enable hybrid ML-KEM SFTP key exchange (mlkem1024nistp384-sha384,
         # mlkem768nistp256-sha256, mlkem768x25519-sha256) with FIPS validation.
-        # Note: Commercial deployments can use endpoint_type="PUBLIC";
-        # AWS GovCloud (US) requires endpoint_type="VPC".
+        # Commercial deployments can use endpoint_type="PUBLIC"; AWS GovCloud (US)
+        # requires endpoint_type="VPC" with endpoint_details (vpc_id, subnet_ids,
+        # security_group_ids).
         transfer.CfnServer(
             self,
             "PqcSftpServer",

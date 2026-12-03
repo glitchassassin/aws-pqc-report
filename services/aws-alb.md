@@ -2,7 +2,7 @@
 
 - **Score:** 4 — Can be configured to support PQC
 - **Category:** Networking & Content Delivery
-- **CNSA 2.0 Alignment:** ⭐ Yes — Listener policy `ELBSecurityPolicy-TLS13-1-3-CNSA2-INTEROP1-FIPS-PQ-2026-07` offers pure `ML-KEM-1024` (`AES-256`, `SHA-384`, FIPS) with classical RFC 9151 fallback; `ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09` supports hybrid `SecP384r1MLKEM1024` with classical fallback.
+- **CNSA 2.0 Alignment:** ⭐ Yes — Listener policy `ELBSecurityPolicy-TLS13-1-3-CNSA2-INTEROP1-FIPS-PQ-2026-07` offers pure `ML-KEM-1024` (`AES-256`, `SHA-384`, FIPS) with classical RFC 9151 fallback; `ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09` supports hybrid `SecP384r1MLKEM1024` ordered behind `X25519MLKEM768` and `SecP256r1MLKEM768` (clients must offer only `SecP384r1MLKEM1024` to negotiate 1024 on that policy).
 - **GovCloud / FIPS:** CNSA 2.0 interop and FIPS PQ policies are documented in commercial and AWS GovCloud (US) Regions; console defaults to a PQ policy while CDK/CloudFormation default to classical `ELBSecurityPolicy-2016-08`.
 
 ## Documentation

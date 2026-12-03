@@ -7,5 +7,5 @@
 ## Documentation
 
 - **Primary AWS Documentation:** [AWS Interconnect Documentation](https://aws.amazon.com/blogs/aws/aws-interconnect-is-now-generally-available-with-a-new-option-to-simplify-last-mile-connectivity/)
-- **AWS CDK v2 (Python) Documentation:** [AWS CDK v2 Python API Reference (no dedicated construct module)](https://docs.aws.amazon.com/cdk/api/v2/python/modules.html)
+- **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_interconnect](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_interconnect.html)
 - **PQC Documentation:** None (service-specific PQC documentation not published)

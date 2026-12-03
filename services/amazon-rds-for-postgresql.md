@@ -2,8 +2,8 @@
 
 - **Score:** 2 — Can be configured to enforce PQC
 - **Category:** Databases
-- **CNSA 2.0 Alignment:** No — RDS for PostgreSQL 18 allowlists hybrid ML-KEM-768 groups (`X25519MLKEM768`, `SecP256r1MLKEM768`) in `ssl_groups`; `ML-KEM-1024` is not allowlisted.
-- **GovCloud / FIPS:** Requires PostgreSQL 18+ and ML-KEM-capable TLS 1.3 clients; GovCloud/FIPS parity for PostgreSQL 18 `ssl_groups` is undocumented.
+- **CNSA 2.0 Alignment:** No — GA RDS for PostgreSQL 18 allowlists hybrid ML-KEM-768 groups (`X25519MLKEM768`, `SecP256r1MLKEM768`) in `ssl_groups`; `ML-KEM-1024` is not allowlisted in GA 18 (PostgreSQL 19 Preview defaults `ssl_groups` to include `SecP384r1MLKEM1024`).
+- **GovCloud / FIPS:** Requires PostgreSQL 18 (18.6+ updates TLS to AWS-LC-FIPS 2025; current is 18.7) and ML-KEM-capable TLS 1.3 clients; GovCloud/FIPS parity for `ssl_groups` is undocumented.
 
 ## Documentation
 
@@ -11,6 +11,7 @@
 - **AWS CDK v2 (Python) Documentation:** [aws_cdk.aws_rds](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_rds.html)
 - **PQC Documentation:**
   - [Using SSL with a PostgreSQL DB instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL.Concepts.General.SSL.html)
+  - [RDS for PostgreSQL versions and TLS updates](https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-versions.html)
   - [AWS Support for Post-Quantum Confidentiality](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)
 
 ## Python CDK v2 — Enforce PQC
@@ -26,7 +27,8 @@ class RdsPostgresPqcStack(Stack):
 
         # Enforce TLS 1.3 + documented hybrid ML-KEM-768 groups (no classical-only fallback).
         # RDS for PostgreSQL 18 allowlists: X25519MLKEM768, SecP256r1MLKEM768,
-        # X25519, prime256v1, secp384r1 (ML-KEM-1024 is not in the allowlist).
+        # X25519, prime256v1, secp384r1 (ML-KEM-1024 is not in the GA 18 allowlist).
+        # Pinning 18.6+ ensures the AWS-LC-FIPS 2025 TLS stack (use latest 18.x, e.g. 18.6/18.7).
         param_group = rds.CfnDBParameterGroup(
             self,
             "Postgres18PqcParamGroup",
@@ -51,7 +53,7 @@ class RdsPostgresPqcStack(Stack):
             self,
             "Postgres18PqcInstance",
             engine="postgres",
-            engine_version="18.1",
+            engine_version="18.6",
             db_instance_class="db.r7g.large",
             allocated_storage="100",
             storage_encrypted=True,
